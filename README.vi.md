@@ -1,8 +1,18 @@
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud DNS Hosting cho FOSSBilling: Loại sản phẩm FOSSBilling giao DNS Hosting của HiTechCloud khi kích hoạt đơn"></p>
+
 # HiTechCloud DNS Hosting cho FOSSBilling
 
-[English](README.md) · Thuộc bộ [module đại lý HiTechCloud](https://github.com/hitechcloudvn/hitechcloud-fossbilling-core)
+[English](README.md) · **Tiếng Việt**
 
-Loại sản phẩm FOSSBilling **`hitechclouddns`** để bán lại HiTechCloud DNS Hosting (HiTechCloud Managed DNS and DNS zones) của [my.hitechcloud.vn](https://my.hitechcloud.vn) qua User API công khai. Khách của bạn đặt mua và thanh toán trên FOSSBilling của bạn; module đặt dịch vụ trên tài khoản đại lý HiTechCloud và trả bằng số dư tài khoản.
+Module FOSSBilling `Servicehitechclouddns` thêm loại sản phẩm để bán HiTechCloud Managed DNS và các vùng DNS của HiTechCloud. Khách đặt mua và trả tiền trên FOSSBilling; module đặt dịch vụ trên tài khoản [my.hitechcloud.vn](https://my.hitechcloud.vn) của bạn qua User API công khai và trả bằng số dư. Mã dùng chung của [hitechcloud-fossbilling-core](https://github.com/hitechcloudvn/hitechcloud-fossbilling-core) đi kèm trong zip phát hành.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-fossbilling-dns-vi.pptx), [PDF](docs/presentation/hitechcloud-fossbilling-dns-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Module FOSSBilling làm được gì: Đặt đơn khi kích hoạt; Danh sách vùng DNS; Gia hạn; Nhập sản phẩm; Tạm ngưng minh bạch; Huỷ và xoá"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Kích hoạt đơn → Gửi đơn → Trả bằng số dư → DNS sẵn sàng"></p>
 
 ## Yêu cầu
 
@@ -10,7 +20,7 @@ FOSSBilling 0.8.x, PHP 8.3+, tài khoản my.hitechcloud.vn có token cá nhân 
 
 ## Cài đặt
 
-1. Tải `hitechcloud-fossbilling-dns-vX.Y.Z.zip` ở [Releases](../../releases), giải nén vào thư mục `modules/` của FOSSBilling (được `modules/Servicehitechclouddns/`, đã kèm thư viện).
+1. Tải `hitechcloud-fossbilling-dns-vX.Y.Z.zip` ở [Releases](https://github.com/hitechcloudvn/hitechcloud-fossbilling-dns/releases), giải nén vào thư mục `modules/` của FOSSBilling (được `modules/Servicehitechclouddns/`, đã kèm thư viện).
 2. Admin → Extensions → kích hoạt **HiTechCloud DNS Hosting**.
 3. Mở phần cài đặt: môi trường (nên bắt đầu bằng **OTE sandbox**), token, *trả hoá đơn gốc bằng số dư*, hệ số markup.
 4. Bấm **Test connection**, rồi **Import products** (sản phẩm tạo ở trạng thái tắt để bạn soát tên và giá).
@@ -31,7 +41,7 @@ FOSSBilling 0.8.x, PHP 8.3+, tài khoản my.hitechcloud.vn có token cá nhân 
 | Kiểm tra kết nối | `GET /details` |
 | Nhập sản phẩm | `admin/servicehitechclouddns/import`: sản phẩm của nhóm, giá đã cộng markup (1M/3M/6M/1Y/2Y/3Y) |
 
-## Giới hạn (nói thẳng)
+## Giới hạn
 
 - Tạm ngưng, bỏ huỷ và đổi gói phụ thuộc User API; thao tác không hỗ trợ sẽ **báo lỗi rõ ràng**, không giả thành công.
 - Dịch vụ gốc tính tiền vào tài khoản HiTechCloud của bạn từ lúc tạo, không phụ thuộc khách đã trả bạn hay chưa.
@@ -46,3 +56,7 @@ CI chạy bộ kiểm thử vòng đời dùng chung của lõi trên module nà
 ## Giấy phép
 
 MIT
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.vi.md)
